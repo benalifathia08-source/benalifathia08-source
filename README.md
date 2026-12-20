@@ -1,9 +1,11 @@
 ## Hi, I'm Fathia 👋
 
 **SOC Analyst & Detection Engineer** · Computer Systems Engineer (MedTech, 2026) · Tunis, Tunisia
+
 I build detections, test them against real attacks, and automate the response. My strength is AI security: I've attacked and hardened ML models and LLM tools.
 
 🔎 **Open to:** SOC Analyst · Security Analyst · Detection Engineer roles, in Europe, the Gulf, Tunisia or remote. Open to 24/7 shifts and relocation.
+
 📫 [LinkedIn](https://www.linkedin.com/in/fathia-ben-ali)
 
 ### Projects
